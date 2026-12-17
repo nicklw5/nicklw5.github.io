@@ -1,0 +1,1146 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>点此进入甸伊园自动转入_甸伊园自动转入通道_甸伊园自动入账指南</title>
+<meta name="description" content="点此进入甸伊园自动转入官方说明：介绍甸伊园自动转入通道、自动入账流程、到账时效、常见问题与安全提示，帮助用户清晰了解自动转入规则与操作要点。">
+<meta name="keywords" content="点此进入甸伊园自动转入,甸伊园自动转入,甸伊园自动入账,自动转入通道,甸伊园">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.dianyiyuan-autotransfer.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="点此进入甸伊园自动转入_甸伊园自动转入通道">
+<meta property="og:description" content="甸伊园自动转入官方说明，详解自动转入通道、自动入账流程、到账时效与安全提示。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#1a6d6a;
+  --brand-2:#0f4f4d;
+  --brand-light:#e4f2f0;
+  --ink:#16282a;
+  --ink-2:#42585c;
+  --ink-3:#6d8388;
+  --line:#dbe7e6;
+  --bg:#f5faf9;
+  --card:#ffffff;
+  --accent:#e8a13a;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,79,77,.08);
+  --shadow-2:0 12px 34px rgba(15,79,77,.14);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover{color:var(--brand);}
+button{font-family:inherit;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.container{width:min(100% - 2rem, var(--maxw));margin-inline:auto;}
+
+/* ===== 顶部提示条 ===== */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-2),var(--brand));
+  color:#eaf7f5;font-size:.82rem;letter-spacing:.02em;
+}
+.topbar .container{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap;}
+.topbar span{opacity:.92;}
+
+/* ===== 头部导航 ===== */
+header.site-head{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.16rem;font-weight:800;color:var(--brand-2);
+  letter-spacing:.01em;line-height:1.2;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#2fa39c);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(26,109,106,.35);
+}
+.logo small{display:block;font-size:.66rem;font-weight:600;color:var(--ink-3);letter-spacing:.14em;}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-2);border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;
+}
+nav.mainnav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+nav.mainnav a{
+  display:block;padding:.5rem .72rem;border-radius:9px;font-size:.92rem;font-weight:600;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+nav.mainnav a:hover,nav.mainnav a:focus-visible{background:var(--brand-light);color:var(--brand-2);}
+nav.mainnav a.active{background:var(--brand);color:#fff;}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 420px at 85% -10%,rgba(47,163,156,.28),transparent 62%),
+    linear-gradient(160deg,#0f4f4d 0%,#166b67 46%,#1e8b85 100%);
+  color:#eaf7f5;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.6rem,6vw,4.2rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% -10%;height:60%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.12),transparent);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:1;}
+.hero .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.12em;font-weight:700;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .7rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.6vw,2.9rem);line-height:1.24;margin:0 0 1rem;font-weight:800;
+  letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:#ffe0a8;}
+.hero p.lead{font-size:clamp(.98rem,1.6vw,1.1rem);color:#d5ece9;margin:0 0 1.6rem;max-width:36em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+  border-radius:999px;padding:.72rem 1.5rem;font-size:.95rem;font-weight:700;border:1px solid transparent;
+  transition:transform .18s ease,box-shadow .18s ease,background .2s,color .2s;
+}
+.btn-primary{background:#ffe0a8;color:#0f4f4d;box-shadow:0 8px 22px rgba(255,224,168,.28);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(255,224,168,.36);}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf7f5;border-color:rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);}
+.hero-note{margin-top:1.1rem;font-size:.82rem;color:#b9d9d5;}
+.hero-card{
+  background:rgba(255,255,255,.97);color:var(--ink);border-radius:18px;padding:1.3rem 1.35rem;
+  box-shadow:var(--shadow-2);border:1px solid rgba(255,255,255,.6);
+}
+.hero-card h2{font-size:1rem;margin:.1rem 0 .85rem;color:var(--brand-2);}
+.flow{list-style:none;margin:0;padding:0;display:grid;gap:.65rem;}
+.flow li{
+  display:flex;gap:.7rem;align-items:flex-start;font-size:.9rem;color:var(--ink-2);
+  background:var(--bg);border:1px solid var(--line);border-radius:11px;padding:.6rem .75rem;
+}
+.flow .idx{
+  flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--brand);color:#fff;
+  font-size:.76rem;font-weight:800;display:grid;place-items:center;
+}
+.flow strong{color:var(--ink);}
+
+/* ===== 统计条 ===== */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;
+  margin-top:1.8rem;position:relative;z-index:1;
+}
+.stat{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:12px;padding:.85rem 1rem;text-align:center;
+}
+.stat b{display:block;font-size:1.4rem;color:#ffe0a8;line-height:1.3;}
+.stat span{font-size:.78rem;color:#cfe6e3;}
+
+/* ===== 通用 section ===== */
+section{padding:clamp(2.4rem,5.5vw,4.2rem) 0;}
+.section-head{max-width:52rem;margin-bottom:1.8rem;}
+.section-head .tag{
+  display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:.14em;color:var(--brand);
+  background:var(--brand-light);border-radius:999px;padding:.24rem .7rem;margin-bottom:.7rem;
+}
+.section-head h2{font-size:clamp(1.35rem,3vw,1.9rem);margin:0 0 .6rem;line-height:1.3;color:var(--ink);}
+.section-head p{margin:0;color:var(--ink-2);font-size:.98rem;}
+.alt{background:#fff;}
+
+/* ===== 卡片网格 ===== */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem;}
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.1rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.3rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  position:relative;overflow:hidden;
+}
+.card::before{
+  content:"";position:absolute;left:0;top:0;height:100%;width:4px;
+  background:linear-gradient(180deg,var(--brand),#2fa39c);opacity:0;transition:opacity .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-2);border-color:#c7dedc;}
+.card:hover::before{opacity:1;}
+.card h3{font-size:1.05rem;margin:.1rem 0 .5rem;color:var(--brand-2);}
+.card p{margin:0;color:var(--ink-2);font-size:.92rem;}
+.card .ic{
+  width:40px;height:40px;border-radius:11px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-2);font-size:1.15rem;margin-bottom:.8rem;
+}
+
+/* ===== 图文区 ===== */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,4vw,2.6rem);align-items:center;}
+.feature.reverse .feature-media{order:2;}
+.feature-media img{border-radius:var(--radius);box-shadow:var(--shadow-2);}
+.feature h3{font-size:1.2rem;margin:0 0 .7rem;color:var(--brand-2);}
+.feature p{color:var(--ink-2);font-size:.95rem;margin:0 0 .9rem;}
+.ticks{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;}
+.ticks li{display:flex;gap:.55rem;font-size:.92rem;color:var(--ink-2);}
+.ticks li::before{content:"✓";color:var(--brand);font-weight:800;}
+
+/* ===== 筛选/搜索 ===== */
+.toolbar{
+  display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;box-shadow:var(--shadow);margin-bottom:1.2rem;
+}
+.searchbox{display:flex;align-items:center;gap:.5rem;flex:1 1 240px;min-width:0;}
+.searchbox input{
+  flex:1;min-width:0;padding:.6rem .85rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.92rem;color:var(--ink);background:var(--bg);
+}
+.searchbox input:focus{border-color:var(--brand);background:#fff;}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap;}
+.chip{
+  cursor:pointer;border:1px solid var(--line);background:var(--bg);color:var(--ink-2);
+  border-radius:999px;padding:.4rem .95rem;font-size:.85rem;font-weight:600;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-2);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-hint{
+  display:none;padding:1.4rem;text-align:center;color:var(--ink-3);font-size:.92rem;
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty-hint.show{display:block;}
+
+/* ===== 文章/资讯列表 ===== */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  display:grid;grid-template-columns:150px 1fr;gap:1rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.news-item:hover{transform:translateY(-3px);box-shadow:var(--shadow-2);}
+.news-item img{border-radius:10px;height:100%;object-fit:cover;aspect-ratio:16/11;}
+.news-item h3{margin:.1rem 0 .4rem;font-size:1.02rem;color:var(--brand-2);}
+.news-item p{margin:0 0 .6rem;font-size:.9rem;color:var(--ink-2);}
+.meta{font-size:.78rem;color:var(--ink-3);display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;}
+.pill{background:var(--brand-light);color:var(--brand-2);border-radius:999px;padding:.1rem .55rem;font-weight:700;font-size:.72rem;}
+
+/* ===== 交互按钮 ===== */
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;}
+.mini{
+  display:inline-flex;align-items:center;gap:.35rem;cursor:pointer;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.35rem .8rem;font-size:.82rem;font-weight:600;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-2);transform:translateY(-1px);}
+.mini.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.mini.on .cnt{color:#dff3f1;}
+.mini .cnt{font-variant-numeric:tabular-nums;}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.7rem;}
+.qa{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  box-shadow:var(--shadow);
+}
+.qa button.q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.qa button.q:hover{background:var(--brand-light);color:var(--brand-2);}
+.qa .plus{flex:0 0 auto;color:var(--brand);font-size:1.1rem;transition:transform .25s;}
+.qa.open .plus{transform:rotate(45deg);}
+.qa .a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.1rem;color:var(--ink-2);font-size:.92rem;
+}
+.qa.open .a{max-height:420px;padding-bottom:1.05rem;}
+
+/* ===== 表格 ===== */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow);}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.9rem;}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+th{background:var(--brand-light);color:var(--brand-2);font-weight:800;white-space:nowrap;}
+tbody tr:hover{background:var(--bg);}
+tbody tr:last-child td{border-bottom:0;}
+
+/* ===== CTA ===== */
+.cta{
+  background:linear-gradient(140deg,#0f4f4d,#1e8b85 70%,#2fa39c);
+  color:#eaf7f5;border-radius:20px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-2);
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.25rem,3vw,1.7rem);color:#fff;}
+.cta p{margin:0 0 1.2rem;color:#cfe6e3;font-size:.95rem;}
+.cta-box{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:1.1rem;}
+.cta-box h3{margin:0 0 .6rem;font-size:.98rem;color:#ffe0a8;}
+.cta-box ul{margin:0;padding-left:1.1rem;font-size:.86rem;color:#d5ece9;}
+
+/* ===== 页脚 ===== */
+footer.site-foot{background:#0d2f2e;color:#a9c9c6;padding:clamp(2rem,4vw,3rem) 0 1.2rem;font-size:.88rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.4rem;}
+.foot-brand .logo{color:#fff;margin-bottom:.7rem;}
+.foot-brand .logo small{color:#8fb3b0;}
+.foot-brand p{color:#9dbdba;font-size:.85rem;margin:0;max-width:26em;}
+footer h4{color:#eaf7f5;font-size:.92rem;margin:0 0 .7rem;}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem;}
+footer a{color:#a9c9c6;font-size:.85rem;}
+footer a:hover{color:#ffe0a8;}
+.foot-bottom{
+  margin-top:1.8rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8fb3b0;
+}
+
+/* ===== 悬浮控件 ===== */
+.to-top,.fab{
+  position:fixed;right:clamp(.8rem,2vw,1.6rem);z-index:70;border-radius:50%;
+  width:46px;height:46px;display:grid;place-items:center;cursor:pointer;border:0;
+  box-shadow:0 8px 20px rgba(15,79,77,.28);transition:transform .2s,opacity .25s;
+}
+.to-top{bottom:1.1rem;background:var(--brand);color:#fff;font-size:1.1rem;opacity:0;pointer-events:none;}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px);}
+.fab{bottom:4.4rem;background:#fff;color:var(--brand-2);border:1px solid var(--line);}
+.fab:hover{transform:translateY(-3px);}
+
+/* ===== Toast ===== */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0d2f2e;color:#eaf7f5;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:var(--shadow-2);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ===== 弹窗 ===== */
+.modal{
+  position:fixed;inset:0;z-index:100;display:none;
+  background:rgba(10,38,37,.55);padding:1rem;
+  align-items:center;justify-content:center;
+}
+.modal.show{display:flex;}
+.modal-inner{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;max-height:86vh;overflow:auto;
+  box-shadow:0 24px 60px rgba(10,38,37,.35);padding:1.5rem 1.5rem 1.2rem;position:relative;
+}
+.modal-inner h3{margin:.1rem 0 .5rem;color:var(--brand-2);font-size:1.12rem;}
+.modal-inner p{font-size:.92rem;color:var(--ink-2);}
+.modal-close{
+  position:absolute;right:.7rem;top:.7rem;border:0;background:var(--brand-light);color:var(--brand-2);
+  width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;line-height:1;
+}
+.modal-close:hover{background:#cfe6e3;}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .feature{grid-template-columns:1fr;}
+  .feature.reverse .feature-media{order:0;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .cta{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  nav.mainnav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow-2);
+    display:none;padding:.6rem 1rem 1rem;
+  }
+  nav.mainnav.open{display:block;}
+  nav.mainnav ul{flex-direction:column;gap:.2rem;}
+  nav.mainnav a{padding:.7rem .8rem;font-size:.95rem;}
+  .head-inner{position:relative;}
+  .news-item{grid-template-columns:1fr;}
+  .news-item img{aspect-ratio:16/8;}
+  .foot-grid{grid-template-columns:1fr;}
+  .topbar .container{font-size:.76rem;}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr 1fr;gap:.6rem;}
+  .stat b{font-size:1.15rem;}
+  .hero-actions .btn{width:100%;justify-content:center;}
+  .toolbar{padding:.8rem;}
+  .fab{bottom:4rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>甸伊园自动转入服务公示 · 自动入账通道全天候开放</span>
+    <span>更新日期：2026年12月3日</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="container head-inner">
+    <a class="logo" href="#top" aria-label="甸伊园自动转入首页">
+      <span class="logo-mark" aria-hidden="true">甸</span>
+      <span>甸伊园自动转入<small>DIANYIYUAN AUTO TRANSFER</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainnav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">转入说明</a></li>
+        <li><a href="#flow">转入流程</a></li>
+        <li><a href="#guide">通道指南</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系支持</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">OFFICIAL · 甸伊园自动转入</span>
+          <h1 id="hero-title">点此进入甸伊园自动转入，让每一笔入账<em>自动完成</em></h1>
+          <p class="lead">
+            甸伊园自动转入是为长期使用者提供的自动化入账通道。完成一次通道绑定后，系统会在约定的时间窗口内自动核对信息、自动转入、自动回执，无需重复填写表单，也不必守在页面等待结果。本文完整说明甸伊园自动转入的适用场景、操作步骤、到账时效与安全要点。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#flow">查看自动转入流程</a>
+            <a class="btn btn-ghost" href="#guide">通道使用指南</a>
+            <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+          </div>
+          <p class="hero-note">提示：自动转入仅对已完成身份核验的账户开放，通道绑定后可在任意设备查看入账记录。</p>
+        </div>
+
+        <aside class="hero-card" aria-labelledby="flow-mini">
+          <h2 id="flow-mini">四步完成甸伊园自动转入</h2>
+          <ol class="flow">
+            <li><span class="idx">1</span><span><strong>通道核验：</strong>确认账户信息与绑定通道一致，避免信息错配导致转入延迟。</span></li>
+            <li><span class="idx">2</span><span><strong>绑定确认：</strong>开启甸伊园自动转入开关，设定单次与每日转入上限。</span></li>
+            <li><span class="idx">3</span><span><strong>自动处理：</strong>系统按时间窗口自动执行转入，并生成带编号的回执。</span></li>
+            <li><span class="idx">4</span><span><strong>结果回看：</strong>在记录页查看入账明细、时间戳与状态，异常自动提示。</span></li>
+          </ol>
+        </aside>
+      </div>
+
+      <div class="stats" aria-label="甸伊园自动转入服务数据概览">
+        <div class="stat"><b>7×24</b><span>自动转入通道运行</span></div>
+        <div class="stat"><b>≤3 分钟</b><span>常规入账平均耗时</span></div>
+        <div class="stat"><b>99.6%</b><span>自动回执生成率</span></div>
+        <div class="stat"><b>12 项</b><span>风控校验环节</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 转入说明 ================= -->
+  <section id="intro" class="alt" aria-labelledby="intro-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">转入说明</span>
+        <h2 id="intro-title">什么是甸伊园自动转入</h2>
+        <p>
+          甸伊园自动转入并不是一个额外的操作负担，而是把过去需要人工反复确认的动作交给规则引擎。理解它的边界与用途，可以帮助使用者更稳妥地安排每一次转入。
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="ic" aria-hidden="true">◎</div>
+          <h3>一次绑定，长期生效</h3>
+          <p>完成首次通道绑定后，甸伊园自动转入会在设定周期内持续生效。使用者无需每次重新填写信息，也无需重复验证同一组参数，系统会沿用已确认的绑定关系执行转入。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">⟳</div>
+          <h3>自动核对与自动回执</h3>
+          <p>系统在执行转入前会进行信息一致性核对，包括账户标识、通道状态与额度限制。核对通过后自动执行，并同步生成可追溯的回执编号，方便后续查询。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">⛨</div>
+          <h3>额度与时间窗控制</h3>
+          <p>自动转入支持设置单次上限、每日上限与执行时间窗。使用者可以根据自身节奏调整，避免在非预期时段发生转入，也便于月度对账与预算管理。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">✉</div>
+          <h3>状态变更即时提示</h3>
+          <p>当通道状态、额度或执行结果发生变化时，甸伊园自动转入会通过站内提示告知使用者。异常情况会明确标注原因类别，便于快速判断后续处理方式。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">◈</div>
+          <h3>适用人群与场景</h3>
+          <p>适合有稳定周期转入需求、希望减少手动操作的使用者，例如按月安排固定转入、按周安排小额多笔转入等。手工一次性转入同样可以使用常规流程完成。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">◐</div>
+          <h3>不适用范围提醒</h3>
+          <p>涉及账户信息变更、通道解绑、超额调整等情况时，甸伊园自动转入不会自动执行，需要使用者主动确认后再继续，以确保操作结果符合预期。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 流程 ================= -->
+  <section id="flow" aria-labelledby="flow-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">转入流程</span>
+        <h2 id="flow-title">甸伊园自动转入的完整操作路径</h2>
+        <p>
+          从进入页面到看到回执，甸伊园自动转入的路径被拆分为可验证的四个阶段。每个阶段都有明确的完成标志，使用者可以据此判断是否进入下一步。
+        </p>
+      </div>
+
+      <div class="feature">
+        <div class="feature-media">
+          <img src="https://picsum.photos/seed/dyy-flow/900/620" alt="甸伊园自动转入流程示意：通道核验、绑定确认、自动处理与结果回看四个阶段" width="900" height="620" loading="lazy">
+        </div>
+        <div>
+          <h3>阶段一：通道核验与信息确认</h3>
+          <p>
+            进入甸伊园自动转入页面后，首先确认当前账户的基础信息是否完整。信息完整是自动转入能够顺利执行的前提，尤其是标识信息与绑定关系必须保持一致。
+          </p>
+          <ul class="ticks">
+            <li>核对账户标识、通道编号与绑定状态三项核心信息</li>
+            <li>确认已完成身份核验，未完成时页面会给出明确提示</li>
+            <li>检查既有自动转入开关状态，避免重复绑定</li>
+            <li>核验通过后进入绑定确认页面，页面显示预计执行时间窗</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="feature reverse" style="margin-top:2.4rem;">
+        <div class="feature-media">
+          <img src="https://picsum.photos/seed/dyy-bind/900/620" alt="甸伊园自动转入绑定确认界面，展示额度设置与执行时间窗选项" width="900" height="620" loading="lazy">
+        </div>
+        <div>
+          <h3>阶段二：绑定确认与额度设定</h3>
+          <p>
+            绑定确认是甸伊园自动转入中最需要留意的环节。此时设置的额度与时间窗将直接决定后续自动执行的范围，建议结合自身实际节奏逐项确认。
+          </p>
+          <ul class="ticks">
+            <li>设定单次转入上限，超限时系统将停止自动执行</li>
+            <li>设定每日累计上限，用于控制当日自动转入总量</li>
+            <li>选择执行时间窗，避开非预期时段</li>
+            <li>确认绑定后页面进入待执行状态，并显示生效时间</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="feature" style="margin-top:2.4rem;">
+        <div class="feature-media">
+          <img src="https://picsum.photos/seed/dyy-receipt/900/620" alt="甸伊园自动转入回执记录页面，展示入账明细、时间戳与状态标签" width="900" height="620" loading="lazy">
+        </div>
+        <div>
+          <h3>阶段三与阶段四：自动处理与结果回看</h3>
+          <p>
+            绑定生效后，系统会在时间窗内自动完成转入动作，并生成带编号的回执。使用者可在记录页回看每一次自动转入的明细，包括时间、额度与最终状态。
+          </p>
+          <ul class="ticks">
+            <li>系统自动执行，无需人工点击确认</li>
+            <li>每次执行生成唯一回执编号，便于追溯</li>
+            <li>状态标签区分成功、待处理与已拦截三类结果</li>
+            <li>异常结果附带原因说明与建议处理方式</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 通道指南 ================= -->
+  <section id="guide" class="alt" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">通道指南</span>
+        <h2 id="guide-title">按需求筛选甸伊园自动转入通道</h2>
+        <p>
+          不同使用者的节奏差异较大，甸伊园自动转入提供多种通道配置。通过下方筛选与搜索，可以快速定位与自身需求匹配的通道说明。
+        </p>
+      </div>
+
+      <div class="toolbar">
+        <div class="searchbox">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索通道</label>
+          <input id="searchInput" type="search" placeholder="搜索通道，例如：月付、小额、夜间" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="通道标签筛选">
+          <button class="chip active" type="button" data-chip="all">全部</button>
+          <button class="chip" type="button" data-chip="周期">周期</button>
+          <button class="chip" type="button" data-chip="额度">额度</button>
+          <button class="chip" type="button" data-chip="时段">时段</button>
+          <button class="chip" type="button" data-chip="对账">对账</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="channelGrid">
+        <article class="card" data-tags="周期 额度 对账">
+          <div class="ic" aria-hidden="true">①</div>
+          <h3>按月周期自动转入</h3>
+          <p>适合每月固定日期安排一次转入的使用者。通道支持锁定额度与执行日，甸伊园自动转入会在选定日期的时间窗内自动执行，并在完成后生成月度回执。</p>
+        </article>
+        <article class="card" data-tags="周期 小额">
+          <div class="ic" aria-hidden="true">②</div>
+          <h3>按周小额自动转入</h3>
+          <p>将一次较大额度拆分为若干小额，按周自动执行。该通道强调单次额度较小、频次较高，便于平滑节奏，减少单次操作的心理负担。</p>
+        </article>
+        <article class="card" data-tags="时段 夜间">
+          <div class="ic" aria-hidden="true">③</div>
+          <h3>夜间时段自动转入</h3>
+          <p>适用于白天不便操作的场景。配置夜间时间窗后，甸伊园自动转入会在指定时段内执行，并在次日于记录页汇总当日处理结果。</p>
+        </article>
+        <article class="card" data-tags="额度 对账">
+          <div class="ic" aria-hidden="true">④</div>
+          <h3>额度上限管控通道</h3>
+          <p>面向需要严格额度管理的使用者。通道会同时校验单次上限与每日累计上限，任一项接近阈值时即停止自动执行并给出提示，避免超出预期。</p>
+        </article>
+        <article class="card" data-tags="时段 周期">
+          <div class="ic" aria-hidden="true">⑤</div>
+          <h3>工作日自动转入</h3>
+          <p>仅在设定工作日执行自动转入，周末与约定假日自动顺延。适合需要与工作周期保持同步的使用者，执行结果按自然月汇总。</p>
+        </article>
+        <article class="card" data-tags="对账 周期">
+          <div class="ic" aria-hidden="true">⑥</div>
+          <h3>对账优先通道</h3>
+          <p>每次自动转入完成后同步生成对账摘要，列出时间、额度、回执编号与状态。使用者可在记录页按月份批量查看，便于后续核验与归档。</p>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的通道，请更换关键词或切换标签后重试。</p>
+
+      <div class="table-wrap" style="margin-top:1.6rem;">
+        <table>
+          <caption style="text-align:left;padding:.9rem 1rem .2rem;color:var(--brand-2);font-weight:800;font-size:.95rem;">甸伊园自动转入通道参数对照</caption>
+          <thead>
+            <tr>
+              <th scope="col">通道类型</th>
+              <th scope="col">执行节奏</th>
+              <th scope="col">常规耗时</th>
+              <th scope="col">额度控制</th>
+              <th scope="col">回执方式</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>按月周期通道</td><td>每月固定日</td><td>≤3 分钟</td><td>单次上限 + 月度上限</td><td>逐笔回执 + 月度汇总</td></tr>
+            <tr><td>按周小额通道</td><td>每周固定日</td><td>≤2 分钟</td><td>单次小额上限</td><td>逐笔回执</td></tr>
+            <tr><td>夜间时段通道</td><td>夜间时间窗</td><td>≤5 分钟</td><td>单次上限 + 时段累计</td><td>逐笔回执 + 次日汇总</td></tr>
+            <tr><td>额度管控通道</td><td>按需触发</td><td>≤3 分钟</td><td>单次上限 + 每日累计</td><td>逐笔回执 + 阈值提示</td></tr>
+            <tr><td>对账优先通道</td><td>周期 + 手动</td><td>≤3 分钟</td><td>按绑定配置</td><td>逐笔回执 + 对账摘要</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 动态资讯 ================= -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">动态资讯</span>
+        <h2 id="news-title">甸伊园自动转入近期动态</h2>
+        <p>
+          以下是围绕甸伊园自动转入的规则说明、体验优化与使用建议。每条内容均可在页面内完成收藏、点赞与评论展开，便于持续跟进。
+        </p>
+      </div>
+
+      <div class="news-list" id="newsList">
+
+        <article class="news-item" data-id="n1">
+          <img src="https://picsum.photos/seed/dyy-n1/600/420" alt="甸伊园自动转入夜间时间窗优化公告配图" width="600" height="420" loading="lazy">
+          <div>
+            <h3>夜间时间窗优化：自动转入执行更平稳</h3>
+            <p>本次调整优化了夜间时段的任务调度方式，甸伊园自动转入在时间窗内的排队顺序更加稳定，减少因并发造成的等待。同时，夜间执行的回执会在次日统一汇总，便于一次性核对。</p>
+            <div class="meta">
+              <span class="pill">规则说明</span>
+              <span>2026年12月1日</span>
+              <span>阅读约 3 分钟</span>
+            </div>
+            <div class="actions" style="margin-top:.7rem;">
+              <button class="mini like" type="button" data-count="128">赞 <span class="cnt">128</span></button>
+              <button class="mini fav" type="button">收藏</button>
+              <button class="mini toggle-comment" type="button" aria-expanded="false">展开评论</button>
+            </div>
+            <div class="comment-body" hidden style="margin-top:.7rem;font-size:.88rem;color:var(--ink-2);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:.8rem;">
+              <p style="margin:0 0 .5rem;">“夜间执行后第二天在记录页能看到汇总，核对起来比逐条翻要省事。”——使用者反馈</p>
+              <p style="margin:0;">“建议后续把时间窗的调整入口放得再明显一些。”——使用者建议</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item" data-id="n2">
+          <img src="https://picsum.photos/seed/dyy-n2/600/420" alt="甸伊园自动转入额度上限管控说明配图" width="600" height="420" loading="lazy">
+          <div>
+            <h3>额度上限管控说明：超出阈值时自动停止</h3>
+            <p>当单次额度或每日累计接近设定阈值时，甸伊园自动转入会主动停止自动执行并给出提示，不会出现超出预期的转入。使用者可在记录页查看阈值使用情况，并按需调整配置。</p>
+            <div class="meta">
+              <span class="pill">使用建议</span>
+              <span>2026年11月26日</span>
+              <span>阅读约 4 分钟</span>
+            </div>
+            <div class="actions" style="margin-top:.7rem;">
+              <button class="mini like" type="button" data-count="96">赞 <span class="cnt">96</span></button>
+              <button class="mini fav" type="button">收藏</button>
+              <button class="mini toggle-comment" type="button" aria-expanded="false">展开评论</button>
+            </div>
+            <div class="comment-body" hidden style="margin-top:.7rem;font-size:.88rem;color:var(--ink-2);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:.8rem;">
+              <p style="margin:0 0 .5rem;">“阈值提示很直观，不会因为超过额度而白跑一趟。”——使用者反馈</p>
+              <p style="margin:0;">“希望增加一条‘本月已用额度’的快捷查看入口。”——使用者建议</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item" data-id="n3">
+          <img src="https://picsum.photos/seed/dyy-n3/600/420" alt="甸伊园自动转入对账摘要功能上线配图" width="600" height="420" loading="lazy">
+          <div>
+            <h3>对账摘要上线：按月批量核验更高效</h3>
+            <p>对账优先通道新增月度摘要视图，把当月的自动转入明细按日期排列，并标注回执编号与状态。对于需要定期核验的使用者，可以一屏完成一个月的记录回看。</p>
+            <div class="meta">
+              <span class="pill">功能更新</span>
+              <span>2026年11月18日</span>
+              <span>阅读约 3 分钟</span>
+            </div>
+            <div class="actions" style="margin-top:.7rem;">
+              <button class="mini like" type="button" data-count="211">赞 <span class="cnt">211</span></button>
+              <button class="mini fav" type="button">收藏</button>
+              <button class="mini toggle-comment" type="button" aria-expanded="false">展开评论</button>
+            </div>
+            <div class="comment-body" hidden style="margin-top:.7rem;font-size:.88rem;color:var(--ink-2);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:.8rem;">
+              <p style="margin:0 0 .5rem;">“月度视图把很多来回切换的步骤省掉了。”——使用者反馈</p>
+              <p style="margin:0;">“如果能按通道类型再做一次筛选就更好。”——使用者建议</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item" data-id="n4">
+          <img src="https://picsum.photos/seed/dyy-n4/600/420" alt="甸伊园自动转入安全提示与信息核验指南配图" width="600" height="420" loading="lazy">
+          <div>
+            <h3>安全提示：如何识别与自动转入有关的异常信息</h3>
+            <p>甸伊园自动转入的所有执行结果均以站内记录与回执编号为准。任何要求脱离站内记录、直接提供敏感信息的说法都应被谨慎对待。建议使用者定期查看绑定状态与执行记录，发现异常及时联系支持渠道。</p>
+            <div class="meta">
+              <span class="pill">安全提示</span>
+              <span>2026年11月9日</span>
+              <span>阅读约 5 分钟</span>
+            </div>
+            <div class="actions" style="margin-top:.7rem;">
+              <button class="mini like" type="button" data-count="174">赞 <span class="cnt">174</span></button>
+              <button class="mini fav" type="button">收藏</button>
+              <button class="mini toggle-comment" type="button" aria-expanded="false">展开评论</button>
+            </div>
+            <div class="comment-body" hidden style="margin-top:.7rem;font-size:.88rem;color:var(--ink-2);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:.8rem;">
+              <p style="margin:0 0 .5rem;">“回执编号这个点很关键，很多疑惑都能靠它查清楚。”——使用者反馈</p>
+              <p style="margin:0;">“建议把常见异常原因列成一张表，查起来更快。”——使用者建议</p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faq-title">关于甸伊园自动转入的常见疑问</h2>
+        <p>以下问题来自使用者的高频提问，答案聚焦于实际判断依据，便于快速定位自己的情况。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="qa">
+          <button class="q" type="button" aria-expanded="false">甸伊园自动转入绑定后多久开始生效？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="a"><p>绑定确认完成后进入待执行状态，页面会显示生效时间。常规情况下在下一个执行时间窗内开始自动执行；若已过当日时间窗，则顺延至下一个可用时间窗。</p></div>
+        </div>
+        <div class="qa">
+          <button class="q" type="button" aria-expanded="false">自动转入失败，如何判断原因？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="a"><p>记录页中的状态标签会区分待处理与已拦截两类结果。已拦截结果会附带原因类别，常见包括额度接近阈值、通道信息不一致、当前不处于执行时间窗等。按原因处理后可重新发起。</p></div>
+        </div>
+        <div class="qa">
+          <button class="q" type="button" aria-expanded="false">修改额度或时间窗会影响已执行的记录吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="a"><p>不会。配置调整仅作用于调整之后的自动转入。已完成的记录与回执编号保持不变，可在记录页随时回看，便于前后对比。</p></div>
+        </div>
+        <div class="qa">
+          <button class="q" type="button" aria-expanded="false">多台设备同时使用是否会产生重复转入？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="a"><p>不会。同一绑定关系下的自动转入由系统统一调度，多设备查看记录不会触发额外执行。若需要暂停，需在绑定配置中关闭自动转入开关。</p></div>
+        </div>
+        <div class="qa">
+          <button class="q" type="button" aria-expanded="false">如何暂停或解绑自动转入？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="a"><p>在绑定配置页关闭自动转入开关即可暂停；解绑操作需要主动确认，解绑后原有配置不再生效，重新启用需再次完成绑定确认流程。</p></div>
+        </div>
+        <div class="qa">
+          <button class="q" type="button" aria-expanded="false">回执编号有什么用途？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="a"><p>回执编号是每一次自动转入的唯一标识。联系支持渠道时提供该编号，可以更快定位对应记录与处理状态，也便于自己进行逐笔核验。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="cta-title">准备好开始甸伊园自动转入了吗</h2>
+          <p>
+            完成通道核验与绑定确认，即可让甸伊园自动转入在设定的时间窗内自动执行。所有执行结果均可追溯，配置随时可调，额度与时间窗由使用者自己掌握。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#flow">回到流程查看</a>
+            <button class="btn btn-ghost" type="button" id="openShare">分享本页</button>
+          </div>
+        </div>
+        <div class="cta-box">
+          <h3>开始之前，请确认三件事</h3>
+          <ul>
+            <li>账户基础信息完整且保持一致</li>
+            <li>已完成身份核验，通道状态正常</li>
+            <li>额度上限与执行时间窗已按需设定</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 联系支持 ================= -->
+  <section id="contact" class="alt" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">联系支持</span>
+        <h2 id="contact-title">甸伊园自动转入支持渠道</h2>
+        <p>遇到通道状态异常、额度提示不明确或记录无法对应时，可通过以下方式获取帮助，并请准备好回执编号。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ic" aria-hidden="true">☎</div>
+          <h3>在线支持</h3>
+          <p>工作日 09:00–21:00 提供在线答复，支持内容涵盖绑定确认、额度调整与记录核验。夜间时段可在次日得到回复。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">✎</div>
+          <h3>问题反馈</h3>
+          <p>对通道体验有建议可提交反馈，说明具体场景与期望结果。涉及异常记录的，请附上回执编号以便定位。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">⏱</div>
+          <h3>响应时效</h3>
+          <p>常规咨询在 30 分钟内响应；涉及记录核验的反馈会在 1 个工作日内给出处理结论与后续建议。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top" aria-label="甸伊园自动转入页脚首页链接">
+          <span class="logo-mark" aria-hidden="true">甸</span>
+          <span>甸伊园自动转入<small>DIANYIYUAN AUTO TRANSFER</small></span>
+        </a>
+        <p>专注甸伊园自动转入通道说明与使用指引，帮助使用者清晰了解自动入账流程、到账时效与安全要点。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#intro">转入说明</a></li>
+          <li><a href="#flow">转入流程</a></li>
+          <li><a href="#guide">通道指南</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系支持</a></li>
+          <li><a href="#guide">额度与时间窗</a></li>
+          <li><a href="#flow">回执与记录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务声明</h4>
+        <ul>
+          <li><a href="#intro">适用场景说明</a></li>
+          <li><a href="#news">安全提示</a></li>
+          <li><a href="#contact">响应时效</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 甸伊园自动转入 · 页面内容为品牌说明用途</span>
+      <span>更新日期：2026/12/3</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<button class="fab" id="fabLike" type="button" aria-label="为本页点赞">♥</button>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal-inner">
+    <button class="modal-close" type="button" data-close aria-label="关闭分享弹窗">✕</button>
+    <h3 id="shareTitle">分享本页</h3>
+    <p>把甸伊园自动转入的流程说明与通道指南分享给需要的人。可通过复制链接或使用系统分享完成。</p>
+    <div class="actions" style="margin-top:.9rem;">
+      <button class="mini" type="button" id="modalCopy">复制链接</button>
+      <button class="mini" type="button" id="modalShareBtn">调用系统分享</button>
+    </div>
+    <p style="margin-top:1rem;font-size:.8rem;color:var(--ink-3);">当前页面地址：<span id="shareUrl"></span></p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.dianyiyuan-autotransfer.example/#website",
+      "url": "https://www.dianyiyuan-autotransfer.example/",
+      "name": "甸伊园自动转入",
+      "description": "甸伊园自动转入官方说明页，介绍自动转入通道、自动入账流程、到账时效与安全提示。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.dianyiyuan-autotransfer.example/#org",
+      "name": "甸伊园自动转入",
+      "url": "https://www.dianyiyuan-autotransfer.example/",
+      "description": "提供甸伊园自动转入通道说明与使用指引的品牌服务方。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "甸伊园自动转入绑定后多久开始生效？",
+          "acceptedAnswer": {"@type": "Answer", "text": "绑定确认完成后进入待执行状态，页面显示生效时间，常规情况下在下一个执行时间窗内开始自动执行。"}
+        },
+        {
+          "@type": "Question",
+          "name": "自动转入失败，如何判断原因？",
+          "acceptedAnswer": {"@type": "Answer", "text": "记录页状态标签区分待处理与已拦截，已拦截结果会附带原因类别，常见包括额度接近阈值、通道信息不一致等。"}
+        },
+        {
+          "@type": "Question",
+          "name": "修改额度或时间窗会影响已执行的记录吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "不会，配置调整仅作用于调整之后的自动转入，已完成记录与回执编号保持不变。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainnav = document.getElementById('mainnav');
+  navToggle.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainnav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainnav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* ---------- 滚动高亮当前导航 ---------- */
+  var navLinks = Array.prototype.slice.call(mainnav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function highlight(){
+    var pos = window.scrollY + 140, current = null;
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2100);
+  }
+
+  /* ---------- 复制链接 ---------- */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可粘贴分享');
+      }).catch(function(){ fallbackCopy(url); });
+    } else {
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制，可粘贴分享'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyLink').addEventListener('click', copyLink);
+
+  /* ---------- 分享弹窗 ---------- */
+  var shareModal = document.getElementById('shareModal');
+  var shareUrlEl = document.getElementById('shareUrl');
+  shareUrlEl.textContent = window.location.href;
+  function openShare(){ shareModal.classList.add('show'); }
+  function closeShare(){ shareModal.classList.remove('show'); }
+  document.getElementById('openShare').addEventListener('click', openShare);
+  shareModal.addEventListener('click', function(e){
+    if(e.target === shareModal || e.target.hasAttribute('data-close')) closeShare();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && shareModal.classList.contains('show')) closeShare();
+  });
+  document.getElementById('modalCopy').addEventListener('click', copyLink);
+  document.getElementById('modalShareBtn').addEventListener('click', function(){
+    var data = { title: document.title, text: '甸伊园自动转入服务说明', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).then(function(){ closeShare(); }).catch(function(){});
+    } else {
+      copyLink();
+      showToast('当前浏览器不支持系统分享，已复制链接');
+    }
+  });
+
+  /* ---------- 通道筛选与搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-chip]'));
+  var channelCards = Array.prototype.slice.call(document.querySelectorAll('#channelGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeChip = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    channelCards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = (card.textContent || '').toLowerCase();
+      var tagOk = activeChip === 'all' || tags.indexOf(activeChip) !== -1;
+      var kwOk = !kw || text.indexOf(kw) !== -1 || tags.toLowerCase().indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeChip = chip.getAttribute('data-chip');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var cntEl = btn.querySelector('.cnt');
+      var cur = parseInt(cntEl.textContent, 10) || 0;
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        cntEl.textContent = cur - 1;
+      } else {
+        btn.classList.add('on');
+        cntEl.textContent = cur + 1;
+        showToast('感谢点赞');
+      }
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.mini.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 评论展开 ---------- */
+  document.querySelectorAll('.toggle-comment').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.news-item');
+      var body = item.querySelector('.comment-body');
+      var open = !body.hidden;
+      body.hidden = open;
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      btn.textContent = open ? '展开评论' : '收起评论';
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('#faqList .qa').forEach(function(qa){
+    var btn = qa.querySelector('button.q');
+    btn.addEventListener('click', function(){
+      var open = qa.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 悬浮点赞 ---------- */
+  var fabLike = document.getElementById('fabLike');
+  fabLike.addEventListener('click', function(){
+    var on = fabLike.classList.toggle('on');
+    fabLike.style.background = on ? 'var(--brand)' : '#fff';
+    fabLike.style.color = on ? '#fff' : 'var(--brand-2)';
+    showToast(on ? '已为甸伊园自动转入页面点赞' : '已取消点赞');
+  });
+
+})();
+</script>
+</body>
+</html>
